@@ -58,11 +58,17 @@ English–Kiswahili code-switching is ordinary in everyday communication rather 
 exceptional. Systems serving these users will encounter multilingual and code-switched input
 and retrieved content as a matter of course.
 
-Publicly documented security evaluation of LLM systems is, in practice, reported
-predominantly in English. Whether robustness measured in English transfers to other
-languages — and to mixed-language text in particular — is an empirical question. Treating it
-as settled risks deploying systems whose defences are weaker than their English-language
-evaluation suggests.
+A working premise of this initiative is that publicly documented security evaluation of LLM
+systems is reported largely in English. That premise is stated here as a motivation rather
+than as a surveyed finding: no systematic review is offered in support of it, and work
+demonstrating substantial multilingual evaluation would narrow the gap this research assumes
+exists. Pointers to such work are welcomed.
+
+If the premise holds, the question that follows is whether robustness measured in English
+transfers to other languages, and to mixed-language text in particular. That question is
+empirical and, as far as this initiative is concerned, open. Treating it as settled would
+risk deploying systems whose defences are weaker than their English-language evaluation
+suggests.
 
 Code-switched text is of particular interest. It is not simply a translation of a
 monolingual utterance: it carries its own grammatical and pragmatic structure, and it may
